@@ -1,0 +1,11 @@
+@"
+build/
+*.o
+*.elf
+*.bin
+*.map
+*.a
+*.so
+.vscode/
+.idea/
+"@ | Out-File -Encoding utf8 .gitignore
